@@ -1,0 +1,6 @@
+{
+  "name": "Flutter Studio",
+  "description": "Native Android Flutter & Dart IDE with real SDK downloads, code editor, pub.dev manager, terminal process runner, and build/export pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
